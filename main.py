@@ -6,11 +6,18 @@ Standard library only; deterministic. Writes exactly one line
 
 import os
 
-LINE = (
-    "Two stars: he works twelve hours a day to buy my salmon, "
+# The review has two beats: the setup (the cat's grudging credit for the
+# salmon the human's labour buys) and the punchline (the human then
+# ignores the cat for a screen that never pets back). Split into named
+# parts so the joke's structure is visible; joining them reproduces
+# the exact one-line review, with no extra spaces or punctuation.
+SETUP = "Two stars: he works twelve hours a day to buy my salmon, "
+PUNCHLINE = (
     "then spends his evenings staring at a glowing box that has "
     "never once petted him back."
 )
+
+LINE = SETUP + PUNCHLINE
 
 
 def main() -> None:
